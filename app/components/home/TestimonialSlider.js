@@ -71,11 +71,11 @@ export default function TestimonialSlider() {
 
     updateVisibleCount();
     window.addEventListener('resize', updateVisibleCount);
-    return () => window.removeEventListener('resize', updateVisibleCount);
+    return () => window.removeEventListener('resize', updateVisibleCount); 
   }, []);
 
   const goToPrevious = () => {
-    setCurrentIndex((prevIndex) => Math.max(0, prevIndex - 1));
+    setCurrentIndex((prevIndex) => Math.max(0, prevIndex - 1)); 
   };
 
   const goToNext = () => {

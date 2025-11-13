@@ -81,22 +81,22 @@ export default function Home() {
           </a>
 
           {/* Live Badge */}
-          <div 
+          {/* <div 
             ref={el => sectionRefs.current['live-badge'] = el}
             className={`live-badge ${getSectionClass('live-badge')}`}
           >
             <div className="live-indicator"></div>
             <span>LIVE</span>
-          </div>
+          </div> */}
 
           {/* Image Rectangle */}
-          <div 
+          {/* <div 
             className="hero-image"
             style={{ transform: `translateY(${scrollY * -0.02}px)` }}
-          ></div>
+          ></div> */}
 
           {/* Description */}
-          <div 
+          {/* <div 
             ref={el => sectionRefs.current['description'] = el}
             className={`hero-description ${getSectionClass('description')}`}
           >
@@ -109,7 +109,7 @@ export default function Home() {
               women whose presence in technology is too often unseen, creating a shared act 
               of recognition and emergence.
             </div>
-          </div>
+          </div> */}
         </div>
       </section>
 
@@ -158,7 +158,7 @@ export default function Home() {
             <p className="change-description">
               Through our survey, we collected more than 200 reflections from women working across AI — their words revealing resilience, isolation, and hope. Each response became one of 24 digital tiles within the installation, glowing softly as visitors engaged. Guests were invited to select up to four tiles that resonated with them most — a simple act that amplified these women's voices. In doing so, the installation turned listening into participation, and participation into recognition.
             </p>
-            <a href="/mosaic-of-voices" className="change-button">
+            <a href="./mosaic-of-voices" className="change-button">
               <span>See their stories</span>
             </a>
           </div>
@@ -230,7 +230,7 @@ export default function Home() {
           <p className="cta-description">
             Your donation helps us reach our goal of introducing 100,000 women and non-binary individuals to machine learning through free education, mentorship, and real-world opportunities.
           </p>
-          <a href="/contact" className="cta-button">
+          <a href="./contact" className="cta-button">
             <span>Support the Future</span>
           </a>
         </div>

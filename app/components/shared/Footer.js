@@ -30,7 +30,7 @@ export default function Footer() {
     <footer ref={footerRef} className="footer-container">
       {/* Main heading */}
       <h2 className={`footer-heading ${isVisible ? 'visible' : ''}`}>
-        Empowering women in ML and AI
+        AI future shaped by all of us
       </h2>
 
       {/* CTA Button */}

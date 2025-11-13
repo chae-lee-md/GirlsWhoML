@@ -62,6 +62,7 @@ export default function Header() {
             <a href="/mosaic-of-voices" className="nav-link">
               Mosaic Of Voices
             </a>
+            
             <a href="/contact" className="header-nav-button">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                 <path
